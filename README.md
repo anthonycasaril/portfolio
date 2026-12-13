@@ -12,13 +12,13 @@ Com o tempo, essa curiosidade virou um jeito de resolver problemas reais. Fundei
 
 | # | Projeto | O que é | Situação |
 |---|---|---|---|
-| 1 | [Gestão Pessoal](01-gestao-pessoal/) | Painéis que reúnem minhas frentes, pendências, segurança e automações | Em operação |
-| 2 | [Apuração 2026](02-apuracao-2026/) | Painel em tempo real do 2º turno, a partir dos boletins de urna do TSE | Encerrado após a eleição |
-| 3 | [Redafy](03-redafy/) | Ecossistema para alunos de escola pública melhorarem suas redações, com cronograma e rotina preditiva personalizados | Pausado desde 21/11/2026 |
-| 4 | [Attuale Engenharia](04-attuale/) | Gestão de obras, medições, estoque e contratos | Em operação |
-| 5 | [Brasitália Cafés](05-brasitalia/) | Clube de fidelidade e mensagens automáticas por WhatsApp | Em operação |
-| 6 | [Borto Advogados](06-borto/) | Gestão de escritório: processos, prazos, horas e financeiro | Em operação |
-| 7 | [Cognisales](07-cognisales/) | Pedidos B2B para celular, integrado ao ERP Questor | Em operação |
+| 1 | [Gestão Pessoal](01-gestao-pessoal/) | Painéis que reúnem minhas frentes, pendências, segurança e automações. Dão uma visão única de tudo o que toco, com alertas e rotinas automáticas desenhadas para o meu jeito de trabalhar. | Em operação |
+| 2 | [Apuração 2026](02-apuracao-2026/) | Painel em tempo real das eleições, do Brasil inteiro até as cidades. Lê e decodifica os boletins de urna publicados pelo TSE e atualiza o resultado a cada 10 segundos. | Encerrado após a eleição |
+| 3 | [Redafy](03-redafy/) | Ecossistema para alunos de escola pública melhorarem suas redações. Usa IA para entender os erros de cada aluno e monta um cronograma e uma rotina preditiva personalizados. | Pausado desde 21/11/2026 |
+| 4 | [Attuale Engenharia](04-attuale/) | Gestão de obras e loteamentos: cronograma, medições, contratos e estoque de materiais. Inclui orçamentos, fornecedores, diário de obra com fotos e notas fiscais. | Em operação |
+| 5 | [Brasitália Cafés](05-brasitalia/) | Clube de fidelidade de uma loja de cafés: o atendente registra a compra e o cliente acumula pontos e entra no ranking. Envia mensagens automáticas por WhatsApp. | Em operação |
+| 6 | [Borto Advogados](06-borto/) | Gestão de um escritório de advocacia: processos, prazos, contratos, horas e financeiro. Reúne também o chat da equipe, as cobranças e os documentos de cada caso. | Em operação |
+| 7 | [Cognisales](07-cognisales/) | Pedidos B2B feitos pelo celular e integrados ao ERP da empresa. Transforma os dados em venda: ciclo de compra de cada cliente, rotas por região e o que oferecer. | Em operação |
 
 Os sistemas dos clientes foram desenvolvidos sob contrato. Por isso o código e os dados ficam privados, e os prints usam apenas informações fictícias.
 
