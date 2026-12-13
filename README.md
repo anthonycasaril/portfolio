@@ -15,8 +15,8 @@ Com o tempo, essa curiosidade virou um jeito de resolver problemas reais. Fundei
 | 1 | [Gestão Pessoal](01-gestao-pessoal/) | Painéis que reúnem minhas frentes, pendências, segurança e automações | Em operação |
 | 2 | [Apuração 2026](02-apuracao-2026/) | Painel em tempo real do 2º turno, a partir dos boletins de urna do TSE | Encerrado após a eleição |
 | 3 | [Redafy](03-redafy/) | Ecossistema para alunos de escola pública melhorarem suas redações, com cronograma e rotina preditiva personalizados | Pausado desde 21/11/2026 |
-| 4 | [Attuale](04-attuale/) | Gestão de obras, medições, estoque e contratos | Em operação |
-| 5 | [Brasitália](05-brasitalia/) | Clube de fidelidade e mensagens automáticas por WhatsApp | Em operação |
+| 4 | [Attuale Engenharia](04-attuale/) | Gestão de obras, medições, estoque e contratos | Em operação |
+| 5 | [Brasitália Cafés](05-brasitalia/) | Clube de fidelidade e mensagens automáticas por WhatsApp | Em operação |
 | 6 | [Borto Advogados](06-borto/) | Gestão de escritório: processos, prazos, horas e financeiro | Em operação |
 | 7 | [Cognisales](07-cognisales/) | Pedidos B2B para celular, integrado ao ERP Questor | Em operação |
 
