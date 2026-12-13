@@ -1,6 +1,6 @@
-# Sistema de Gestão Pessoal
+# Gestão Pessoal
 
-Sistema de uso pessoal. Uma visão única de tudo o que a Cognifica toca.
+Sistema de uso pessoal. Painéis que reúnem minhas frentes e dão uma visão única de tudo o que a Cognifica toca.
 
 ## O que reúne
 - Frentes: o status de tudo que está em andamento.

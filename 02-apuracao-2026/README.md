@@ -1,4 +1,4 @@
-# Apuração ao vivo, Eleições 2026
+# Apuração 2026
 
 Projeto próprio. Painel em tempo real da apuração das Eleições Gerais 2026 (2º turno em 25/10/2026), com o Brasil inteiro e mergulho em Santa Catarina, construído sobre os dados públicos do TSE.
 

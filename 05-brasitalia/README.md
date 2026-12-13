@@ -1,4 +1,4 @@
-# Brasitália (Empório Conecta)
+# Brasitália
 
 Cliente: Brasitália. Sob contrato. Sistema de relacionamento e clube de fidelidade de uma loja de cafés.
 
