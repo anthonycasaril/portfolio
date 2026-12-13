@@ -1,12 +1,20 @@
 # Anthony Casaril
 
-Construo soluções de inteligência artificial e sistemas completos, do banco de dados à tela. Fundador da Cognifica.
+Aprendiz em tecnologia com foco em dados, automação e inteligência artificial. Fundador da Cognifica.
 
 ## Minha história
 
-Comecei a programar aos 11 anos, em Python. O que me puxou para a tecnologia foi a cibersegurança: escrevia meus próprios scripts de ataque a redes Wi-Fi para entender como elas funcionavam, e passei muito tempo dentro do Linux, aprendendo como as máquinas e as redes realmente operam.
+Comecei a programar aos 11 anos, com Python, e foi ali que construí a base de lógica e de resolução de problemas que uso até hoje. O que me puxou para a tecnologia foi a cibersegurança: escrevia meus próprios scripts de ataque a redes Wi-Fi para entender como elas funcionavam. Dessa curiosidade vieram os estudos em pentest, OSINT e, principalmente, sistemas Linux, onde passei muito tempo aprendendo como as máquinas e as redes realmente operam.
 
-Com o tempo, essa curiosidade virou um jeito de resolver problemas reais. Fundei a Cognifica para levar soluções de IA a negócios e a pessoas: sistemas que entendem o contexto de quem os usa, automatizam o trabalho repetitivo e viram rotina no dia a dia. Cuido de tudo sozinho, da ideia e do banco de dados até a tela, a hospedagem, o backup e a manutenção.
+Com o tempo, ampliei a atuação para ferramentas low-code, automação de processos e aplicações práticas de IA.
+
+Atuei como menor aprendiz em uma startup de análise de dados, trabalhando com SQL, Pentaho e Power BI. Participei de todo o caminho da informação: extração, organização e visualização em dashboards.
+
+Também desenvolvi experiência em marketing digital e na construção de landing pages, o que me levou a criar meu próprio curso introdutório sobre geração de imagens com inteligência artificial.
+
+Hoje sou fundador da Cognifica, empresa de tecnologia que criei para levar soluções a negócios não apenas por meio da IA, mas com o auxílio dela. Na parte técnica, desenvolvo painéis e sistemas de dados sob medida e automações de processos, e cuido de tudo sozinho: da ideia e do banco de dados até a tela, a hospedagem, o backup e a manutenção.
+
+Aos 18 anos, busco oportunidades para aprender com profissionais experientes, contribuir com dedicação e evoluir em projetos voltados a dados e inteligência artificial.
 
 ## O que construí
 
