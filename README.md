@@ -10,6 +10,7 @@ Este repositório é uma vitrine. Não tem código, só a explicação de cada s
 |---|---|---|
 | [Redafy](redafy/) | Ecossistema para alunos de escola pública melhorarem suas redações, com cronograma e rotina preditiva personalizados | Pausado desde 21/11/2026 |
 | [Apuração ao vivo, Eleições 2026](apuracao-eleicoes-2026/) | Painel em tempo real do 2º turno, lendo os boletins de urna publicados pelo TSE | Encerrado após o 2º turno |
+| [Painel Anthony](painel-anthony/) | Painel pessoal que reúne frentes, pendências, segurança e automações | Em uso |
 
 ## Sistemas para clientes (sob contrato)
 

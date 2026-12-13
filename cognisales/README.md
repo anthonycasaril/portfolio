@@ -1,0 +1,18 @@
+# Cognisales
+
+Cliente: Brasitália. Sob contrato. Produto de pedidos e inteligência de vendas B2B, feito para celular.
+
+## O que faz
+- O vendedor registra o pedido pelo celular.
+- O sistema transforma os dados em venda: ciclo de compra de cada cliente, rotas por região, o que oferecer.
+- Substitui o Mercos e tira os vendedores da tela de pedidos do ERP.
+- Perfis: administrador, vendedor e convidado.
+
+## Como foi montado
+- Servidor em Bun com login, API própria e Postgres 17 próprio.
+- Sincronizador com o ERP Questor, **só leitura**: cópia das tabelas liberadas, estoque a cada 10 minutos e por produto na hora. Tela de integração para acompanhar.
+- Deploy automático na VPS; backup diário.
+- Interface pensada primeiro para celular, com padrões de gesto e componentes documentados para reaproveitar nos outros sistemas.
+
+## Prints
+Em `prints/`. Só com dados fictícios.
