@@ -4,6 +4,10 @@ Anthony Casaril. Construo sistemas completos do banco de dados à tela: produtos
 
 Este repositório é o meu portfólio. Não tem código, só a explicação de cada sistema e prints com dados fictícios.
 
+## Sobre a Cognifica
+
+A Cognifica foi fundada por Anthony Casaril, que começou a programar aos 11 anos, em Python. Cresceu brincando com scripts de cibersegurança e testes em redes e Wi-Fi, e foi daí que veio o interesse por tecnologia. Com o tempo, passou a usar o que aprendeu para resolver problemas de negócio: hoje a Cognifica desenvolve, hospeda e mantém sistemas sob medida para pequenos negócios e constrói produtos próprios.
+
 ## Projetos próprios
 
 | Projeto | O que é | Situação |
