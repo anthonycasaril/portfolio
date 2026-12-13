@@ -5,7 +5,7 @@ Cliente: Brasitália. Sob contrato. Sistema de relacionamento e clube de fidelid
 ## O que faz
 - O atendente digita telefone e valor da compra; o sistema encontra o cliente e soma os pontos (R$ 50 = 1 ponto).
 - Alimenta o ranking do Clube Espresso Conecta.
-- Mensagens automáticas por WhatsApp (agradecimento pós-compra e lembretes), em horário comercial e com trava de segurança.
+- Mensagens automáticas pela API do WhatsApp (agradecimento pós-compra e lembretes), em horário comercial e com trava de segurança.
 - Descadastro com registro de quem fez e quando.
 
 ## Como foi montado
