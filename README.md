@@ -2,7 +2,7 @@
 
 Anthony Casaril. Construo sistemas completos do banco de dados à tela: produtos próprios e sistemas sob medida para clientes, que eu mesmo hospedo e mantenho.
 
-Este repositório é uma vitrine. Não tem código, só a explicação de cada sistema e prints com dados fictícios.
+Este repositório é o meu portfólio. Não tem código, só a explicação de cada sistema e prints com dados fictícios.
 
 ## Projetos próprios
 
