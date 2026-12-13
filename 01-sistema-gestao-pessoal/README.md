@@ -1,4 +1,4 @@
-# Painel Anthony
+# Sistema de Gestão Pessoal
 
 Sistema de uso pessoal, não é entrega para cliente. Uma visão única do que a Cognifica toca.
 
