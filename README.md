@@ -28,6 +28,12 @@ Atualmente, busco oportunidades para aprender com profissionais experientes, con
 | 6 | [Borto Advogados](06-borto/) | Gestão de um escritório de advocacia: processos, prazos, contratos, horas e financeiro. Reúne também o chat da equipe, as cobranças e os documentos de cada caso. | Em operação |
 | 7 | [Cognisales](07-cognisales/) | Pedidos B2B feitos pelo celular e integrados ao ERP da empresa. Transforma os dados em venda: ciclo de compra de cada cliente, rotas por região e o que oferecer. | Em operação |
 
+## Projetos na startup de dados
+
+Além dos sistemas acima, como menor aprendiz em uma startup de análise de dados desenvolvi vários projetos internos para clientes da empresa, com SQL, Pentaho, Power BI e Python. Por serem trabalhos internos, não exibo nomes nem dados. Um exemplo:
+
+- **Dashboard com atualização automática, para uma transportadora:** montei o dashboard em Power BI e criei um robô em Python que atualizava os dados dele sozinho, sem ninguém precisar carregar planilhas à mão.
+
 Os sistemas dos clientes foram desenvolvidos sob contrato. Por isso o código e os dados ficam privados, e os prints usam apenas informações fictícias.
 
 ## Base técnica
