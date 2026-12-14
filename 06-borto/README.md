@@ -17,4 +17,11 @@ Cliente: Borto Advogados. Sob contrato. Sistema interno de gestão de escritóri
 - Hospedagem na VPS com backup diário.
 
 ## Prints
-Em `prints/`. Só com dados fictícios.
+
+Sistema sob sigilo profissional: todo o conteúdo (clientes, processos, advogados e números) está borrado. Aparecem só a estrutura e a navegação das telas.
+
+![Geral](prints/geral.png)
+
+![Processos](prints/processos.png)
+
+![Equipe](prints/equipe.png)
