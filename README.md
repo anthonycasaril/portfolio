@@ -30,7 +30,7 @@ Atualmente, busco oportunidades para aprender com profissionais experientes, con
 
 ## Projetos na startup de dados
 
-Além dos sistemas acima, como menor aprendiz em uma startup de análise de dados desenvolvi vários projetos internos para clientes da empresa, com SQL, Pentaho, Power BI e Python. Por serem trabalhos internos, não exibo nomes nem dados. Um exemplo:
+Além dos sistemas acima, como menor aprendiz em uma startup de análise de dados desenvolvi vários microprojetos internos para clientes da empresa, com SQL, Pentaho, Power BI e Python. Por serem trabalhos internos, não exibo nomes nem dados. Um exemplo:
 
 - **Dashboard com atualização automática, para uma transportadora:** montei o dashboard em Power BI e criei um robô em Python que atualizava os dados dele sozinho, sem ninguém precisar carregar planilhas à mão.
 
