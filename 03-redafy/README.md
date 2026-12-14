@@ -21,4 +21,11 @@ Produto próprio. Ecossistema para alunos, principalmente de escola pública, me
 - Pesquisa de mercado, PRD e roadmap escritos junto com o produto.
 
 ## Prints
-Em `prints/`.
+
+![Dashboard com nota atual, plano semanal e meta](prints/dashboard.png)
+
+![Evolução por competência](prints/evolucao-competencia.png)
+
+![Avaliação da redação, versão para celular](prints/avaliacao-celular.png)
+
+![Como cada competência foi avaliada](prints/avaliacao-por-competencia.png)
