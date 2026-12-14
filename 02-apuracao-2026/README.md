@@ -18,4 +18,11 @@ Projeto próprio. Painel em tempo real da apuração das Eleições Gerais 2026 
 - Serve o painel e uma API JSON local, hospedados na VPS própria.
 
 ## Prints
-Em `prints/`.
+
+Todos os números vêm dos dados públicos do TSE.
+
+![Brasil, presidente](prints/brasil.png)
+
+![Santa Catarina, cidade por cidade](prints/santa-catarina.png)
+
+![Votos no exterior](prints/exterior.png)
