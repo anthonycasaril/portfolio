@@ -15,4 +15,13 @@ Cliente: Brasitália. Sob contrato. Sistema de relacionamento e clube de fidelid
 - Deploy automático por GitHub Actions para a VPS, com chave restrita a um único comando.
 
 ## Prints
-Em `prints/`. Só com clientes fictícios.
+
+Valores em reais ocultados pelo próprio sistema. Nomes de clientes e de produtos borrados, por contrato.
+
+![Dashboard](prints/dashboard.png)
+
+![Operação](prints/operacao.png)
+
+![Operação: finalidade, gênero e captação](prints/operacao-detalhes.png)
+
+![Mensagens automáticas](prints/mensagens.png)
