@@ -15,4 +15,19 @@ Cliente: Brasitália. Sob contrato. Produto de pedidos e inteligência de vendas
 - Interface pensada primeiro para celular, com padrões de gesto e componentes documentados para reaproveitar nos outros sistemas.
 
 ## Prints
-Em `prints/`. Só com dados fictícios.
+
+Telas do celular. Clientes, produtos, valores e números de pedido estão borrados, por contrato.
+
+![Hoje: atividades e rota do dia](prints/hoje.png)
+
+![Dashboard](prints/dashboard.png)
+
+![Dashboard de clientes](prints/dashboard-clientes.png)
+
+![Lista de clientes](prints/clientes.png)
+
+![Resumo do cliente](prints/cliente-resumo.png)
+
+![Perfil do cliente e pedidos](prints/cliente-perfil.png)
+
+![Novo pedido](prints/novo-pedido.png)
