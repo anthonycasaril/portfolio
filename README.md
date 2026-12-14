@@ -16,6 +16,15 @@ Sou fundador da Cognifica, empresa de tecnologia que criei para levar soluções
 
 Aos 18 anos, busco oportunidades para aprender com profissionais experientes, contribuir com dedicação e evoluir gradualmente em projetos voltados a dados e inteligência artificial.
 
+## Linha do tempo
+
+| Idade | Marco |
+|---|---|
+| 11 anos | Início na programação, com Python. Primeiros scripts e interesse por cibersegurança. |
+| 14 anos | Atuação como menor aprendiz em uma startup de análise de dados, com SQL, Pentaho e Power BI. |
+| 16 anos | Criação da Cognifica. |
+| 18 anos | Hoje, fundador da Cognifica, empresa de tecnologia que desenvolve painéis, sistemas de dados sob medida e automações de processos, com apoio da inteligência artificial. |
+
 ## O que construí
 
 | # | Projeto | O que é | Situação |
