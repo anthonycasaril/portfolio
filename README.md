@@ -4,17 +4,17 @@ Aprendiz em tecnologia com foco em dados, automação e inteligência artificial
 
 ## Minha história
 
-Comecei a programar aos 11 anos, com Python, e foi ali que construí a base de lógica e de resolução de problemas que uso até hoje. O que me puxou para a tecnologia foi a cibersegurança: escrevia meus próprios scripts de ataque a redes Wi-Fi para entender como elas funcionavam. Dessa curiosidade vieram os estudos em pentest, OSINT e, principalmente, sistemas Linux, onde passei muito tempo aprendendo como as máquinas e as redes realmente operam.
+Iniciei na programação aos 11 anos, com Python, desenvolvendo uma base em lógica e em resolução de problemas. Meu interesse pela tecnologia nasceu na cibersegurança: elaborava scripts próprios de ataque a redes Wi-Fi com o objetivo de compreender o seu funcionamento. A partir disso, aprofundei meus estudos em pentest, OSINT e sistemas Linux.
 
-Com o tempo, ampliei a atuação para ferramentas low-code, automação de processos e aplicações práticas de IA.
+Ao longo dos anos, ampliei minha atuação para ferramentas low-code, automação de processos e aplicações práticas de inteligência artificial.
 
-Atuei como menor aprendiz em uma startup de análise de dados, trabalhando com SQL, Pentaho e Power BI. Participei de todo o caminho da informação: extração, organização e visualização em dashboards.
+Atuei como menor aprendiz em uma startup de análise de dados, trabalhando com SQL, Pentaho e Power BI. Nessa experiência, acompanhei o processo de extração, organização e visualização de informações por meio de dashboards.
 
-Também desenvolvi experiência em marketing digital e na construção de landing pages, o que me levou a criar meu próprio curso introdutório sobre geração de imagens com inteligência artificial.
+Também adquiri experiência em marketing digital e na construção de landing pages, o que contribuiu para a criação de um curso introdutório próprio sobre geração de imagens com inteligência artificial.
 
-Hoje sou fundador da Cognifica, empresa de tecnologia que criei para levar soluções a negócios não apenas por meio da IA, mas com o auxílio dela. Na parte técnica, desenvolvo painéis e sistemas de dados sob medida e automações de processos, e cuido de tudo sozinho: da ideia e do banco de dados até a tela, a hospedagem, o backup e a manutenção.
+Sou fundador da Cognifica, empresa de tecnologia que criei para levar soluções a negócios não apenas por meio da inteligência artificial, mas com o auxílio dela. Na parte técnica, desenvolvo painéis e sistemas de dados sob medida e automações de processos, responsabilizando-me por todas as etapas: banco de dados, interface, hospedagem, backup e manutenção.
 
-Aos 18 anos, busco oportunidades para aprender com profissionais experientes, contribuir com dedicação e evoluir em projetos voltados a dados e inteligência artificial.
+Aos 18 anos, busco oportunidades para aprender com profissionais experientes, contribuir com dedicação e evoluir gradualmente em projetos voltados a dados e inteligência artificial.
 
 ## O que construí
 
