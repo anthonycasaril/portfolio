@@ -12,9 +12,9 @@ Ao longo dos anos, ampliei minha atuação para ferramentas low-code, automaçã
 
 Aos 16 anos, criei a Cognifica. O nome expressa a ideia que a move: a seleção natural, agora movida pela inteligência. Na próxima era, a seleção não se dará apenas pelo fato de viver, mas por utilizar o que já existe para não ser utilizado. Esse é o sentido de "cognificar": quem emprega a inteligência das máquinas para evoluir é quem permanece.
 
-Hoje, como fundador, atuo nessa proposta: utilizo a inteligência artificial para levar soluções completas de resolução de problemas reais ao mercado B2B, com painéis e sistemas de dados sob medida e automações de processos. Sou responsável por toda a parte técnica, do banco de dados à interface, à hospedagem, ao backup e à manutenção, com o auxílio dos meus agentes de IA.
+Hoje, como fundador, atuo nessa proposta: utilizo a inteligência artificial para levar soluções completas de resolução de problemas reais ao mercado B2B, com painéis e sistemas de dados sob medida e automações de processos. Sou responsável por toda a parte técnica, do banco de dados à interface, à hospedagem, ao backup e à manutenção.
 
-Atualmente, busco oportunidades para aprender com profissionais experientes, contribuir com dedicação e evoluir gradualmente em projetos voltados a dados e inteligência artificial.
+Atualmente, busco, com humildade, oportunidades para aprender com profissionais experientes, contribuir com dedicação e evoluir gradualmente em projetos voltados a dados e inteligência artificial.
 
 ## O que construí
 
