@@ -11,6 +11,7 @@ Cliente: Brasitália. Sob contrato. Produto de pedidos e inteligência de vendas
 ## Como foi montado
 - Servidor em Bun com login, API própria e Postgres 17 próprio.
 - Sincronizador com o ERP Questor, **só leitura**: cópia das tabelas liberadas, estoque a cada 10 minutos e por produto na hora. Tela de integração para acompanhar.
+- Rotas pelas ruas calculadas em um servidor próprio (OSRM, com o mapa do Sul do Brasil), sem depender de serviço pago. O roteiro do dia mostra o trajeto no mapa, a distância e o tempo total, e abre direto no Waze ou no Google Maps.
 - Deploy automático na VPS; backup diário.
 - Interface pensada primeiro para celular, com padrões de gesto e componentes documentados para reaproveitar nos outros sistemas.
 
@@ -31,3 +32,5 @@ Telas do celular. Clientes, produtos, valores e números de pedido estão borrad
 ![Perfil do cliente e pedidos](prints/cliente-perfil.png)
 
 ![Novo pedido](prints/novo-pedido.png)
+
+![Roteiro do dia, com rota pelas ruas](prints/roteiro.png)
