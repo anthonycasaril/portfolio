@@ -13,4 +13,15 @@ Gestão de obras e loteamentos: obras e cronograma, medições e boletins, contr
 - Deploy automático e backup diário.
 
 ## Prints
-Em `prints/`. Só com dados fictícios.
+
+Valores em reais ocultados pelo próprio sistema. Nomes de obra, pessoas e locais borrados, por contrato.
+
+![Dashboard](prints/dashboard.png)
+
+![Financeiro da obra](prints/financeiro.png)
+
+![Visão geral da obra](prints/obra-geral.png)
+
+![Cronograma por trimestre](prints/cronograma.png)
+
+![Previsão do tempo e dias trabalháveis](prints/previsao-do-tempo.png)
