@@ -14,4 +14,13 @@ Sistema de uso pessoal. Painéis que reúnem minhas frentes e dão uma visão ú
 Mesma base dos sistemas de clientes: Vite, React 19, Tailwind, shadcn/ui, servidor próprio e Postgres próprio na VPS, com backup diário.
 
 ## Prints
-Sem prints, porque o sistema contém dados pessoais.
+
+Valores em reais ocultados pelo próprio sistema e dados pessoais borrados.
+
+![Geral](prints/geral.png)
+
+![Gastos](prints/gastos.png)
+
+![Agenda](prints/agenda.png)
+
+![Status](prints/status.png)
